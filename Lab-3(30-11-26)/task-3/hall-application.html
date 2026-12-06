@@ -1,0 +1,230 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hall Management System</title>
+</head>
+
+<body>
+
+    <h2 align="center">
+        RAJSHAHI UNIVERSITY OF ENGINEERING & TECHNOLOGY<br>
+        Department of Electronics & Telecommunication Engineering
+    </h2>
+
+    <h3 align="center">
+        Hall Management System<br>
+        Hall Seat Application Form
+    </h3>
+
+    <hr>
+
+    <form action="hall-confirm.html" method="get">
+
+        <fieldset>
+            <legend>Student Information</legend>
+
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name"
+            minlength="3" required>
+
+            <br><br>
+
+            <label for="roll">Roll Number:</label>
+            <input type="text" id="roll" name="roll"
+            pattern="[0-9]{7}"
+            title="Enter your 7-digit roll number"
+            required>
+
+            <br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <br><br>
+
+            <label for="mobile">Mobile Number:</label>
+            <input type="tel" id="mobile" name="mobile"
+            pattern="01[0-9]{9}"
+            title="Enter 11 digits starting with 01"
+            required>
+
+            <br><br>
+
+            <label for="department">Department:</label>
+
+            <select id="department" name="department" required>
+                <option value="">Select Department</option>
+                <option value="ETE">ETE</option>
+                <option value="EEE">EEE</option>
+                <option value="CSE">CSE</option>
+                <option value="ME">ME</option>
+                <option value="CE">CE</option>
+            </select>
+
+            <br><br>
+
+            <label for="session">Academic Session:</label>
+
+            <select id="session" name="session" required>
+                <option value="">Select Session</option>
+                <option value="2022-2023">2022-2023</option>
+                <option value="2023-2024">2023-2024</option>
+                <option value="2024-2025">2024-2025</option>
+                <option value="2025-2026">2025-2026</option>
+            </select>
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Hall Seat Information</legend>
+
+            <label for="hall">Preferred Hall:</label>
+
+            <select id="hall" name="hall" required>
+                <option value="">Select Hall</option>
+                <option value="Male Hall">Male Hall</option>
+                <option value="Female Hall">Female Hall</option>
+            </select>
+
+            <br><br>
+
+            Room Type:
+
+            <br>
+
+            <label>
+                <input type="radio" name="room"
+                value="Single" required>
+                Single Room
+            </label>
+
+            <br>
+
+            <label>
+                <input type="radio" name="room"
+                value="Double">
+                Double Room
+            </label>
+
+            <br>
+
+            <label>
+                <input type="radio" name="room"
+                value="Shared">
+                Shared Room
+            </label>
+
+            <br><br>
+
+            Preferred Facilities:
+
+            <br>
+
+            <label>
+                <input type="checkbox" name="facility"
+                value="Internet">
+                Internet
+            </label>
+
+            <br>
+
+            <label>
+                <input type="checkbox" name="facility"
+                value="Study Table">
+                Study Table
+            </label>
+
+            <br>
+
+            <label>
+                <input type="checkbox" name="facility"
+                value="Attached Bathroom">
+                Attached Bathroom
+            </label>
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Available Room Information</legend>
+
+            <table>
+                <caption>Room Type and Capacity</caption>
+
+                <thead>
+                    <tr>
+                        <th scope="col">Room Type</th>
+                        <th scope="col">Capacity</th>
+                        <th scope="col">Facilities</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Single Room</td>
+                        <td>1 Student</td>
+                        <td>Private Room</td>
+                    </tr>
+
+                    <tr>
+                        <td>Double Room</td>
+                        <td>2 Students</td>
+                        <td>Shared Room</td>
+                    </tr>
+
+                    <tr>
+                        <td>Shared Room</td>
+                        <td>4 Students</td>
+                        <td>Common Facilities</td>
+                    </tr>
+                </tbody>
+
+                <tfoot>
+                    <tr>
+                        <td colspan="3">
+                            Final room allocation depends on availability.
+                        </td>
+                    </tr>
+                </tfoot>
+
+            </table>
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Additional Information</legend>
+
+            <label for="reason">Reason for Applying:</label>
+
+            <br><br>
+
+            <textarea id="reason" name="reason"
+            rows="4" cols="50"
+            placeholder="Write your reason here..."></textarea>
+
+            <br><br>
+
+            <label for="duration">Required Duration (Months):</label>
+
+            <input type="number" id="duration" name="duration"
+            min="1" max="48" required>
+
+        </fieldset>
+
+        <br>
+
+        <button type="submit">Submit Application</button>
+
+        <button type="reset">Clear Form</button>
+
+    </form>
+
+</body>
+</html>
